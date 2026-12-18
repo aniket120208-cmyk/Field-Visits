@@ -2,6 +2,8 @@
 
 An offline-first visit log for field agents. Write down a shop visit in seconds, see today's visits at a glance, and let syncing catch up when there is signal. The visit is always saved on the device first.
 
+**Live app:** [https://aniket120208-cmyk.github.io/Field-Visits/](https://aniket120208-cmyk.github.io/Field-Visits/)
+
 ![Field Visits running in a desktop browser](docs/screenshots/desktop.png)
 
 <p align="center">
@@ -23,6 +25,8 @@ flutter run -d chrome
 That single command fetches packages, builds the app, and opens it in Chrome. Use `flutter run` instead to target a connected Android or iOS device or emulator.
 
 At phone widths the app uses the full screen. On a wide window it sits inside a phone-style frame. The app adapts at any width, including a compact layout for short screens such as 320 x 640.
+
+The web build is also hosted on GitHub Pages at [https://aniket120208-cmyk.github.io/Field-Visits/](https://aniket120208-cmyk.github.io/Field-Visits/), served from the `gh-pages` branch. To refresh it after code changes, run `flutter build web --release --base-href /Field-Visits/` and publish `build/web` to `gh-pages`.
 
 ## Try the flow
 
